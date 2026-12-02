@@ -68,7 +68,7 @@ RUN --mount=type=bind,target=rust-toolchain.toml,src=rust-toolchain.toml \
     cargo --version
 
 # Stage: Download uv
-FROM ghcr.io/astral-sh/uv:0.13.9@sha256:d3b601f0c7b118bc1753febf7c41cc80981df678445e0254284eecf84db79a7d AS uv
+FROM ghcr.io/astral-sh/uv:0.13.12@sha256:9a080616fc96583cc7014041433121eec66b0e00d255a25b4d9ba81397716fbb AS uv
 # Stage: Base python image
 FROM ghcr.io/goauthentik/fips-python:3.14.10-p1-slim-trixie-fips@sha256:bd582ea454d3f4ab6f64010ea8e0f153242279465ed1ef95b0d2b8046d2e7993 AS python-base
 
